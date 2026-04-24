@@ -1,0 +1,8 @@
+ul, ol, dl {
+    padding-left: 1rem;
+    font-size: 0.875rem;
+}
+
+ul li, ol li, dl li {
+    line-height: 1.8;
+}

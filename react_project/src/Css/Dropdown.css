@@ -1,0 +1,215 @@
+.dropup, .dropend, .dropdown, .dropstart {
+    position: relative;
+}
+
+.dropdown-toggle {
+    white-space: nowrap;
+}
+
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+h6, .h6, .h6 {
+    font-size: .937rem;
+}
+
+h1, .h1, h2, .h2, h3, .h3, h4, .h4, h5, .h5, h6, .h6, .h1, .h2, .h3, .h4, .h5, .h6 {
+    font-weight: 500;
+    line-height: 1;
+}
+h6, .h6 {
+    font-size: 1rem;
+}
+h1, .h1, h2, .h2, h3, .h3, h4, .h4, h5, .h5, h6, .h6 {
+    margin-top: 0;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+    line-height: 1.2;
+}
+
+.container-scroller {
+    overflow: hidden;
+}
+
+.page-body-wrapper.full-page-wrapper {
+    width: 100%;
+    min-height: 100vh;
+    padding-top: 0;
+}
+.page-body-wrapper {
+    min-height: calc(100vh - 60px);
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-direction: row;
+    flex-direction: row;
+    padding-left: 0;
+    padding-right: 0;
+    padding-top: 60px;
+}
+.container, .container-fluid, .container-sm, .container-md, .container-lg, .container-xl, .container-xxl {
+    width: 100%;
+    padding-right: var(--bs-gutter-x, 0.75rem);
+    padding-left: var(--bs-gutter-x, 0.75rem);
+    margin-right: auto;
+    margin-left: auto;
+}
+
+.content-wrapper {
+    background: #f3f3f3;
+    padding: 2.1rem 1.04rem;
+    width: 100%;
+    -webkit-flex-grow: 1;
+    flex-grow: 1;
+}
+.px-0 {
+    padding-right: 0 !important;
+    padding-left: 0 !important;
+}
+
+.row {
+    --bs-gutter-x: 20px;
+    --bs-gutter-y: 0;
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: calc(-1 * var(--bs-gutter-y));
+    margin-right: calc(-.5 * var(--bs-gutter-x));
+    margin-left: calc(-.5 * var(--bs-gutter-x));
+}
+
+.mx-auto {
+    margin-right: auto ;
+    margin-left: auto 
+}
+
+@media (min-width: 992px) {
+    .col-lg-4 {
+        flex: 0 0 auto;
+        width: 33.33333%;
+    }
+}
+
+.auth .brand-logo {
+    margin-bottom: 2rem;
+}
+
+.form-control {
+    border: 1px solid #f3f3f3;
+    font-weight: 400;
+    font-size: 0.875rem;
+}
+
+.form-control-lg {
+    min-height: 3.5rem;
+    padding: 0.94rem 1.94rem;
+    font-size: 1.25rem;
+    border-radius: 0.3rem;
+}
+
+.auth form .form-group {
+    margin-bottom: 1.5rem;
+}
+
+.mt-3{
+    margin-top: 1rem !important;
+}
+
+.auth form .auth-form-btn {
+    height: 50px;
+    line-height: 1.5;
+}
+.btn.btn-lg, .btn-group-lg > .btn {
+    font-size: 0.875rem;
+}
+
+.btn-primary, .btn-primary:hover {
+    box-shadow: 0 2px 2px 0 rgba(77, 131, 255, 0.14), 0 3px 1px -2px rgba(77, 131, 255, 0.2), 0 1px 5px 0 rgba(77, 131, 255, 0.12);
+}
+.btn {
+    font-size: 0.875rem;
+    line-height: 1;
+    font-weight: 400;
+}
+.font-weight-medium {
+    font-weight: 500;
+}
+
+.btn-lg, .btn-group-lg > .btn {
+    padding: 1rem 3rem;
+    font-size: 0.875rem;
+    border-radius: 0.1875rem;
+}
+.btn-primary {
+    color: #000;
+    background-color: #4d83ff;
+    border-color: #4d83ff;
+}
+
+.text-primary {
+    --bs-text-opacity: 1;
+    color: rgba(13, 110, 253, 1) !important;
+}
+
+.text-center {
+    text-align: center !important;
+}
+.mt-4 {
+    margin-top: 1.5rem !important;
+}
+
+.pt-3 {
+    padding-top: 1rem !important;
+}
+
+.auth .auth-form-light {
+    background: #ffffff;
+}
+@media (min-width: 576px) {
+    .px-sm-5 {
+        padding-right: 3rem !important;
+        padding-left: 3rem !important;
+    }
+}
+.py-5 {
+    padding-top: 3rem !important;
+    padding-bottom: 3rem !important;
+}
+.px-4 {
+    padding-right: 1.5rem !important;
+    padding-left: 1.5rem !important;
+}
